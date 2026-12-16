@@ -1,4 +1,4 @@
-# California summer electricity prices: drought and heat
+# Summer Wholesale Electricity Price Risk Under Compound Drought and Heat in California
 
 This project looks at whether a dry winter and hot summer months go along with higher wholesale electricity prices in California. It covers two price hubs, SP15 (Southern California) and NP15 (Northern California), for June to September, 2009–2025.
 
